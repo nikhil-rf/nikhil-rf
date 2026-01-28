@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Nikhil👋<br>I like building things<br>I love building things—from ideas to execution. Whether it’s creating a simple landing page or turning a concept into a fully functional SaaS MVP, I enjoy the entire process of bringing products to life and making them usable for real people. I’m also open to remote opportunities where I can contribute, learn, and build impactful products. Feel free to contact me if you’d like to collaborate or bring your idea to life.
+Hi, I'm Nikhil👋<br>I like working on something that people actually want 🤌<br>I love building things—from ideas to execution. Whether it’s creating a simple landing page or turning a concept into a fully functional SaaS MVP, I enjoy the entire process of bringing products to life and making them usable for real people. I’m also open to remote opportunities where I can contribute, learn, and build impactful products. Feel free to contact me if you’d like to collaborate or bring your idea to life.
 
 
 ## 🌐 Socials:
